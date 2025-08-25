@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="sr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI Bet Generator v2 — no-build</title>
+
+    <!-- Tailwind via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- React 18 (UMD) -->
+    <script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin></script>
+
+    <!-- Babel in-browser transpile (for JSX) -->
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+    <!-- Your custom styles (loads after Tailwind so it can override) -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="min-h-screen bg-neutral-50 text-neutral-900">
+    <noscript>Ova app zahteva JavaScript.</noscript>
+    <div id="root"></div>
+
+    <!-- App code (JSX). Presets: env+react so modern JS/JSX works widely. -->
+    <script type="text/babel" data-presets="env,react" src="app.js"></script>
+  </body>
+</html>

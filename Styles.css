@@ -1,0 +1,11 @@
+/* Polish paket A — globalni stilovi */
+:root { --ring: 99 102 241; }
+:where(button,[role="button"],a,input,select,textarea).focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(var(--ring), .6);
+}
+:where(table tr:not(:last-child)) { border-bottom: 1px solid rgba(120,120,120,.22); }
+:where(table td, table th) { padding-top: .5rem; padding-bottom: .5rem; line-height: 1.5; }
+:where(.big-figure){ text-shadow: 0 1px 0 rgba(0,0,0,.12); }
+:where(.tabular-nums){ font-variant-numeric: tabular-nums; }
+@media (prefers-reduced-motion: reduce){ .animate-pulse { animation: none !important; } }
